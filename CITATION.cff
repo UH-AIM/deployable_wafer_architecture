@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Deployable 3D architectures from wafer-fabricated precursors"
+authors:
+  - family-names: Wang
+    given-names: Yue
+    affiliation: "University of Houston"
+  - family-names: Shum
+    given-names: Kelvin
+    affiliation: "University of Houston"
+  - family-names: Song
+    given-names: Yuyang
+    affiliation: "Toyota Research Institute of North America"
+  - family-names: Chen
+    given-names: Tian
+    affiliation: "Imperial College London"
+    orcid: "https://orcid.org/0000-0002-9100-7202"
+version: 1.0.0
+date-released: 2026-05-26
+license: MIT
+repository-code: "https://github.com/UH-AIM/deployable_wafer_architecture"
